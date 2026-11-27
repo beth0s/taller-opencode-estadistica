@@ -1,0 +1,621 @@
+id_hogar,provincia,area,sexo_jefe,edad_jefe,nivel_educativo,miembros,lengua_materna,ingreso_mensual,gasto_mensual,acceso_internet,fecha_encuesta
+H0565,El Collao,Urbano,M,31,Secundaria,2,Castellano,1730,1900,No,17/10/2025
+H0142,El Collao,Rural,M,48,Primaria,4,Aimara,900,920,No,07/10/2025
+H0436,Puno,Rural,M,70,Superior no universitaria,3,Aimara,1500,1030,Sí,14/10/2025
+H0071,Melgar,Rural,M,60,Primaria,4,Quechua,690,1310,no,15/10/2025
+H0292,Chucuito,Rural,M,35,Primaria,4,Quechua,520,1130,No,27/11/2025
+H0259,Yunguyo,Urbano,M,55,Secundaria,6,Castellano,2310,1390,Sí,02/10/2025
+H0299,Huancané,Rural,M,46,Primaria,6,Castellano,1060,1150,Sí,11/10/2025
+H0230,San Román,URBANO,F,43,Secundaria,4,Quechua,1640,1220,Sí,19/11/2025
+H0250,Azángaro,Urbano,M,60,Secundaria,7,Aimara,1200,860,Sí,18/10/2025
+H0384,Puno,Urbano,Femenino,49,Secundaria,4,Quechua,3440,2250,Sí,08/10/2025
+H0338,Huancané,Rural,M,66,Sin nivel,10,Quechua,680,870,No,19/10/2025
+H0111,San Antonio de Putina,Urbano,F,24,Primaria,3,Castellano,850,960,No,30/11/2025
+H0295,San Román,Urbano,M,64,Superior universitaria,4,Aimara,2000,1070,Sí,27/10/2025
+H0388,Sandia,Rural,M,35,Secundaria,4,Quechua,,760,Sí,20/11/2025
+H0456,Puno,Urbano ,M,51,Sin nivel,4,Quechua,1100,1170,Sí,23/11/2025
+H0201,San Román,Urbano,M,31,Superior universitaria,5,Castellano,2740,1320,Sí,17/10/2025
+H0334,San Román,Rural,M,62,Primaria,5,Aimara,1870,1270,No,01/10/2025
+H0160,San Román,Urbano,F,30,Secundaria,3,Castellano,2570,2020,Sí,31/10/2025
+H0442,Huancané,Rural,M,57,Primaria,7,Quechua,280,1100,no,07/10/2025
+H0322,San Román,Urbano ,M,38,Sin nivel,4,Castellano,1110,1130,Sí,13/11/2025
+H0054,Huancané,Rural,M,43,Primaria,2,Quechua,820,910,No,07/11/2025
+H0558,Azángaro,Rural,M,51,Primaria,4,Quechua,1640,1170,No,04/10/2025
+H0452,Puno,Urbano,F,71,Superior no universitaria,3,Castellano,1130,1380,Sí,27/11/2025
+H0249,Puno,Rural,F,58,Secundaria,4,Quechua,1190,1070,No,18/11/2025
+H0281,San Román,Urbano,M,60,Sin nivel,5,Aimara,930,1140,Sí,26/10/2025
+H0102,Puno,Urbano,F,47,Secundaria,6,Aimara,3870,3290,No,08/10/2025
+H0423,Melgar,Urbano,M,38,Secundaria,4,Quechua,1600,910,No,05/11/2025
+H0508,Puno,Urbano,M,49,Secundaria,5,Quechua,1220,1390,Sí,28/11/2025
+H0427,Chucuito,Rural,M,51,Primaria,7,Quechua,1030,1090,No,16/10/2025
+H0328,Huancané,Urbano,M,30,Secundaria,4,Quechua,,1370,Si,2025-10-28
+H0447,San Román,Urbano,M,42,Sin nivel,6,Aimara,830,670,No,04/11/2025
+H0155,San Antonio de Putina,Urbano,m,62,Secundaria,2,Castellano,4010,2430,No,2025-10-03
+H0500,Azángaro,Urbano,Femenino,51,Superior no universitaria,7,Castellano,2000,1380,Sí,2025-11-18
+H0527,Sandia,Rural,M,74,Primaria,4,Castellano,470,1350,No,18/10/2025
+H0530,Sandia,Rural,M,61,Secundaria,5,Quechua,2810,2420,No,16/11/2025
+H0386,Carabaya,Rural,M,49,Secundaria,4,Aimara,1730,1440,Sí,17/11/2025
+H0325,Lampa,Rural,F,56,Primaria,3,Aimara,1600,920,No,30/11/2025
+H0156,Puno,Urbano,F,41,Primaria,2,Quechua,3300,2120,Sí,29/11/2025
+H0237,Carabaya,Rural,M,46,Primaria,4,Aimara,510,580,No,15/11/2025
+H0294,El Collao,Rural,F,62,Primaria,8,Castellano,690,1160,No,01/10/2025
+H0486,Sandia,Rural,M,19,Secundaria,5,Quechua,1430,1860,Sí,20/11/2025
+H0371,Chucuito,Urbano,F,30,Secundaria,5,Quechua,1880,1270,No,16/11/2025
+H0389,Melgar,Rural,M,44,Secundaria,4,Aimara,1550,1450,No,21/11/2025
+H0537,Lampa,Rural,M,37,Secundaria,2,Aimara,,830,Sí,27/10/2025
+H0418,Melgar,Urbano,F,32,Secundaria,5,Aimara,710,920,Sí,02/10/2025
+H0355,Puno,Urbano,M,48,Primaria,5,Aimara,1430,1050,Sí,09/11/2025
+H0372,Puno,Urbano,F,61,Superior universitaria,2,Quechua,1250,1270,Si,12/11/2025
+H0133,San Román,Urbano,F,56,Superior no universitaria,3,Castellano,1430,850,Sí,19/10/2025
+H0385,El Collao,Urbano,F,25,Superior no universitaria,3,Castellano,2020,1910,Sí,04/10/2025
+H0598,Chucuito,Urbano,M,46,Primaria,3,Aimara,890,970,Sí,01/11/2025
+H0516,Yunguyo,Urbano,F,39,Secundaria,4,Quechua,2170,1840,Sí,23/10/2025
+H0499,Puno,Rural,M,46,Primaria,7,Quechua,999999,890,No,12/11/2025
+H0510,San Román,Urbano,F,37,Primaria,6,Quechua,999999,1010,Sí,12/10/2025
+H0575,Carabaya,Rural,m,25,Primaria,4,Castellano,580,250,No,29/11/2025
+H0240,El Collao,Rural,M,53,Primaria,1,Castellano,560,410,Sí,21/11/2025
+H0135,Azángaro,Urbano,M,37,Primaria,3,Aimara,1340,1100,No,07/11/2025
+H0203,Azángaro,Rural,F,39,Sin nivel,7,Aimara,1000,1380,No,04/10/2025
+H0273,Yunguyo,Rural,M,36,Secundaria,2,Castellano,1230,780,No,02/10/2025
+H0109,Moho,Rural,F,46,Sin nivel,4,Castellano,790,820,No,2025-11-30
+H0099,Azángaro,Rural,M,37,Sin nivel,2,Quechua,1050,1310,No,31/10/2025
+H0143,Puno,Urbano,M,39,Superior no universitaria,3,Quechua,5580,3190,Sí,29/11/2025
+H0505,Puno,Urbano,F,47,Superior universitaria,5,Castellano,2290,2170,Sí,03/10/2025
+H0596,Puno,Urbano,F,60,Secundaria,3,Aimara,2390,2150,Sí,28/10/2025
+H0274,San Román,Urbano,M,49,Superior no universitaria,3,Quechua,3430,2680,Sí,12/11/2025
+H0448,Azángaro,Urbano,M,47,Superior universitaria,2,Castellano,3930,3240,Sí,2025-11-11
+H0221,El Collao,Urbano,M,35,Secundaria,8,Castellano,2330,2180,No,24/10/2025
+H0260,Melgar,Rural,M,43,Secundaria,1,Quechua,1690,1610,No,16/11/2025
+H0100,Melgar,Rural,F,43,Superior no universitaria,2,Aimara,1560,990,No,29/11/2025
+H0343,Puno,urbano,M,60,Secundaria,3,Castellano,1870,1020,Sí,20/11/2025
+H0214,El Collao,Urbano,M,45,Secundaria,1,Castellano,2690,1170,Sí,07/11/2025
+H0572,Sandia,Rural,M,55,Primaria,6,Quechua,1090,930,Sí,09/11/2025
+H0567,Yunguyo,Urbano,M,38,Superior no universitaria,6,Castellano,1420,,Sí,20/10/2025
+H0180,Carabaya,Rural,M,25,Primaria,4,Castellano,1280,1020,No,2025-11-15
+H0147,Puno,Rural,M,36,Secundaria,1,Aimara,2070,900,Sí,03/10/2025
+H0169,Puno,Urbano,F,31,Superior no universitaria,6,Aimara,2620,1910,Sí,20/11/2025
+H0317,El Collao,Urbano,M,28,Primaria,2,Castellano,2730,2540,Sí,15/11/2025
+H0271,Puno,Urbano,M,64,Sin nivel,3,Castellano,2220,1430,Si,12/10/2025
+H0110,Chucuito,Rural,M,47,Primaria,2,Quechua,640,900,No,27/10/2025
+H0014,San Román,Urbano,M,62,Superior no universitaria,2,Castellano,3180,2440,SI,04/10/2025
+H0410,San Román,Urbano,F,55,Secundaria,6,Castellano,1450,1010,Sí,11/11/2025
+H0061,Lampa,RURAL,F,54,Primaria,1,Aimara,1080,1170,No,01/11/2025
+H0506,Carabaya,Rural,M,49,Secundaria,6,Aimara,670,980,Sí,06/11/2025
+H0570,Sandia,Rural,F,39,Secundaria,4,Quechua,2860,1480,No,01/10/2025
+H0284,San Román,Urbano,Masculino,71,Superior no universitaria,4,Castellano,1600,1500,Sí,15/10/2025
+H0262,Huancané,Rural,M,43,Secundaria,4,Castellano,830,1100,No,14/11/2025
+H0451,Sandia,Urbano,M,84,Secundaria,1,Aimara,1480,640,Sí,05/10/2025
+H0309,Huancané,Rural,M,54,Secundaria,5,Quechua,940,920,Sí,25/11/2025
+H0004,Chucuito,rural,M,39,Secundaria,4,Castellano,1620,840,Sí,22/10/2025
+H0420,Melgar,Rural,M,59,Primaria,5,Aimara,1080,880,No,28/11/2025
+H0169,Puno,Urbano,F,31,Superior no universitaria,6,Aimara,2620,1910,Sí,20/11/2025
+H0561,San Román,Urbano,M,45,Secundaria,1,Castellano,3880,2160,Sí,19/11/2025
+H0188,Puno,Rural,F,55,Primaria,4,Aimara,710,430,Sí,2025-11-09
+H0321,San Román,Urbano,M,55,Superior no universitaria,4,Castellano,2160,1410,No,12/10/2025
+H0053,El Collao,Rural,F,58,Primaria,2,Quechua,1470,1380,Sí,11/10/2025
+H0018,Chucuito,rural,M,40,Secundaria,5,Quechua,590,600,Sí,11/11/2025
+H0335,San Román,Urbano,M,51,Superior no universitaria,3,Castellano,2430,1660,SI,21/10/2025
+H0051,Moho,Rural,M,65,Secundaria,7,Quechua,3040,2340,No,21/11/2025
+H0192,Lampa,Rural,Masculino,30,Secundaria,4,Quechua,2130,1000,No,19/11/2025
+H0116,Puno,Urbano,F,51,Primaria,4,Quechua,2350,1670,No,20/10/2025
+H0380,San Antonio de Putina,Rural,M,47,Primaria,5,Aimara,500,1010,Sí,2025-10-22
+H0464,Lampa,Rural,M,30,Primaria,2,Quechua,1200,1220,No,08/10/2025
+H0545,San Román,Urbano ,M,50,Secundaria,7,Castellano,2240,1960,Sí,14/10/2025
+H0592,Melgar,Rural,M,58,Primaria,5,Quechua,,600,No,09/11/2025
+H0179,San Román,URBANO,M,22,Sin nivel,4,Castellano,1520,1020,Sí,02/10/2025
+H0058,El Collao,Rural,M,41,Secundaria,2,Aimara,1210,950,No,2025-11-21
+H0241,San Román,Urbano,M,54,Secundaria,5,Quechua,2850,1620,No,14/11/2025
+H0524,Melgar,Urbano,Masculino,30,Superior universitaria,4,Castellano,2050,1000,Sí,03/11/2025
+H0031,Azángaro,Urbano,M,20,Superior no universitaria,6,Castellano,1560,1010,Si,04/11/2025
+H0282,Azángaro,Rural,M,33,Secundaria,1,Aimara,1860,600,Sí,09/11/2025
+H0056,San Antonio de Putina,Urbano,F,33,Secundaria,3,Castellano,690,960,Sí,14/10/2025
+H0382,Lampa,rural,M,69,Secundaria,5,Castellano,2320,1330,Sí,30/10/2025
+H0453,Azángaro,Rural,F,18,Superior no universitaria,9,Quechua,950,1260,si,10/10/2025
+H0023,San Antonio de Putina,Rural,F,56,Secundaria,4,Quechua,460,320,No,09/11/2025
+H0380,San Antonio de Putina,Rural,M,47,Primaria,5,Aimara,500,1010,Sí,2025-10-22
+H0215,Puno,Urbano,M,36,Secundaria,3,Quechua,2230,1830,Sí,2025-11-01
+H0441,San Román,Rural,M,35,Primaria,5,Aimara,680,1140,No,22/11/2025
+H0052,Chucuito,Rural,M,46,Secundaria,4,Castellano,1650,1120,Sí,12/11/2025
+H0047,Melgar,Rural,M,53,Primaria,4,Aimara,1680,1730,No,14/11/2025
+H0210,San Román,Rural,M,36,Sin nivel,5,Castellano,830,1270,No,18/11/2025
+H0522,San Román,Urbano,F,41,Secundaria,6,Castellano,2990,1950,Sí,03/10/2025
+H0141,Melgar,Rural,M,63,Primaria,5,Castellano,540,570,Sí,19/10/2025
+H0559,Huancané,Urbano,M,9,Superior universitaria,2,Quechua,1270,1190,no,2025-11-18
+H0515,Lampa,RURAL,M,36,Superior no universitaria,5,Aimara,660,690,No,15/11/2025
+H0443,San Román,Urbano,M,36,Secundaria,4,Aimara,1890,1970,si,23/10/2025
+H0398,San Román,Urbano,M,40,Superior universitaria,1,Castellano,3130,2420,Sí,01/10/2025
+H0466,Puno,Rural,M,43,Superior universitaria,4,Aimara,1300,1160,No,19/11/2025
+H0467,El Collao,Rural,M,50,Primaria,2,Quechua,850,950,No,08/11/2025
+H0253,Puno,Urbano,M,47,Secundaria,8,Aimara,1160,1080,Sí,27/10/2025
+H0223,Moho,Urbano,F,42,Secundaria,5,Castellano,2300,1640,No,03/10/2025
+H0393,Melgar,Rural,M,30,Sin nivel,6,Quechua,620,820,No,07/10/2025
+H0454,San Antonio de Putina,Rural,F,49,Primaria,6,Aimara,650,630,No,04/10/2025
+H0098,Sandia,Rural,F,59,Secundaria,4,Quechua,3350,2750,Sí,10/10/2025
+H0468,San Román,Urbano,M,48,Sin nivel,7,Castellano,1380,1540,Sí,13/11/2025
+H0562,Chucuito,Urbano,F,29,Secundaria,2,Quechua,740,1060,Sí,06/10/2025
+H0459,Azángaro,Urbano,M,33,Secundaria,4,Castellano,4180,2810,No,27/10/2025
+H0024,Puno,Urbano,M,34,Secundaria,10,Quechua,1880,1470,Sí,18/11/2025
+H0488,Huancané,Urbano,F,47,Secundaria,4,Castellano,,1350,Sí,16/11/2025
+H0356,San Antonio de Putina,Urbano,M,210,Sin nivel,3,Aimara,820,1040,Sí,20/11/2025
+H0293,San Román,Urbano,F,30,Primaria,3,Quechua,1340,1660,No,22/10/2025
+H0301,San Román,Urbano,M,71,Superior universitaria,4,Aimara,2280,1580,Sí,05/11/2025
+H0581,San Antonio de Putina,URBANO,M,31,Secundaria,6,Castellano,3140,2310,Sí,19/10/2025
+H0243,Yunguyo,Urbano,M,40,Secundaria,5,Castellano,1460,1400,Sí,15/11/2025
+H0589,Carabaya,rural,M,33,Sin nivel,5,Aimara,700,920,No,23/11/2025
+H0307,Melgar,Urbano,F,46,Sin nivel,2,Quechua,960,1430,No,04/10/2025
+H0285,San Román,Urbano,M,45,Secundaria,4,Castellano,900,1180,No,28/10/2025
+H0193,Huancané,Rural,M,18,Secundaria,2,Quechua,890,660,No,12/11/2025
+H0599,Sandia,Urbano,M,52,Secundaria,3,Castellano,1800,1250,Si,16/10/2025
+H0083,Huancané,Rural,F,46,Primaria,5,Quechua,720,960,no,24/10/2025
+H0577,Lampa,Rural,M,26,Secundaria,4,Aimara,1450,1660,Sí,17/10/2025
+H0233,San Román,Urbano,M,26,Secundaria,6,Castellano,2340,1790,Sí,23/10/2025
+H0402,Carabaya,Urbano,M,47,Primaria,4,Quechua,1750,1440,Sí,24/10/2025
+H0039,San Román,Urbano,M,45,Superior no universitaria,2,Castellano,2180,1760,No,23/10/2025
+H0550,San Román,Urbano,M,46,Secundaria,2,Quechua,1600,760,No,26/11/2025
+H0011,Sandia,Rural,F,58,Primaria,7,Castellano,1110,660,Sí,18/11/2025
+H0566,Huancané,Rural,F,48,Sin nivel,6,Quechua,870,1590,Sí,15/10/2025
+H0033,San Román,Rural,M,45,Primaria,7,Quechua,1160,720,No,09/10/2025
+H0205,San Román,Urbano,M,56,Secundaria,6,Castellano,1850,1780,Sí,24/10/2025
+H0381,Puno,Rural,M,60,Secundaria,9,Aimara,1570,1320,Sí,28/10/2025
+H0432,Puno,Urbano,M,26,Secundaria,6,Castellano,1720,,Sí,06/10/2025
+H0415,El Collao,Rural,F,33,Primaria,3,Aimara,1280,870,No,30/10/2025
+H0026,Chucuito,Rural,M,33,Primaria,6,Aimara,1060,1060,No,10/10/2025
+H0306,Chucuito,Rural,M,43,Sin nivel,4,Aimara,740,910,No,08/11/2025
+H0587,Puno,Rural,M,52,Primaria,4,Aimara,770,150,Sí,09/10/2025
+H0305,Azángaro,Urbano,F,40,Superior universitaria,5,Quechua,4140,2580,Sí,18/10/2025
+H0323,Chucuito,RURAL,F,58,Secundaria,7,Quechua,960,1010,No,12/11/2025
+H0130,Melgar,rural,M,74,Secundaria,4,Aimara,990,1060,Sí,13/10/2025
+H0440,El Collao,URBANO,F,68,Secundaria,5,Quechua,1120,780,No,15/11/2025
+H0090,San Román,Rural,M,48,Primaria,6,Quechua,620,410,No,21/10/2025
+H0066,Yunguyo,Urbano,M,36,Secundaria,5,Aimara,770,510,Sí,29/10/2025
+H0378,Chucuito,Urbano,Masculino,51,Secundaria,3,Castellano,720,740,Sí,09/11/2025
+H0341,San Román,Urbano,M,26,Superior no universitaria,6,Castellano,4350,2210,Sí,12/10/2025
+H0194,Melgar,Urbano,M,51,Secundaria,2,Castellano,1120,1190,Sí,04/10/2025
+H0290,San Román,Urbano,M,44,Primaria,7,Aimara,,1000,No,30/11/2025
+H0431,Melgar,Urbano,M,36,Secundaria,4,Quechua,2550,1540,No,2025-10-01
+H0337,San Román,Urbano,Masculino,43,Secundaria,5,Castellano,3170,2860,Sí,17/10/2025
+H0229,Lampa,Rural,F,56,Secundaria,2,Aimara,530,920,Sí,07/11/2025
+H0358,Huancané,Rural,M,41,Primaria,3,Aimara,,1290,Sí,10/10/2025
+H0376,Puno,Urbano,m,46,Secundaria,3,Castellano,1880,1750,Sí,10/10/2025
+H0041,San Román,Rural,F,37,Primaria,5,Quechua,1100,710,Si,22/11/2025
+H0450,Melgar,Rural,F,44,Primaria,9,Aimara,1350,,Sí,07/11/2025
+H0236,Chucuito,Urbano,M,22,Secundaria,6,Quechua,1070,760,Sí,15/11/2025
+H0319,Puno,URBANO,M,63,Primaria,2,Castellano,1110,560,Sí,08/11/2025
+H0173,Melgar,Rural,M,39,Primaria,5,Quechua,680,670,No,02/11/2025
+H0278,Puno,Urbano,F,41,Secundaria,6,Castellano,800,1250,no,22/11/2025
+H0526,San Antonio de Putina,Urbano ,M,44,Secundaria,7,Castellano,3920,3070,No,28/10/2025
+H0573,Moho,Rural,M,38,Primaria,4,Aimara,2210,1780,No,13/11/2025
+H0330,San Román,Urbano,F,46,Superior universitaria,3,Quechua,4800,,Sí,18/10/2025
+H0245,Puno,Urbano,M,70,Secundaria,5,Castellano,1660,1370,Sí,07/10/2025
+H0057,Melgar,Rural,M,19,Primaria,7,Quechua,1460,1200,Si,03/11/2025
+H0218,Sandia,Rural,M,50,Primaria,3,Quechua,1730,1870,Sí,16/10/2025
+H0072,El Collao,Rural,M,32,Primaria,5,Aimara,760,1380,No,09/11/2025
+H0417,San Román,Urbano,m,43,Secundaria,7,Castellano,2680,2290,No,07/10/2025
+H0405,Puno,Urbano,M,47,Superior universitaria,6,Aimara,2670,1300,Sí,12/11/2025
+H0091,Sandia,Urbano,M,57,Primaria,3,Quechua,2360,1690,Sí,27/10/2025
+H0167,Sandia,Urbano,M,50,Primaria,4,Quechua,1720,1410,Si,27/10/2025
+H0286,San Román,Urbano,M,49,Secundaria,9,Castellano,500,1210,Sí,21/10/2025
+H0171,Azángaro,Rural,F,21,Secundaria,5,Quechua,1100,1200,No,05/10/2025
+H0055,Huancané,Rural,M,48,Primaria,5,Quechua,870,760,No,2025-11-17
+H0395,San Antonio de Putina,Urbano,F,37,Secundaria,6,Castellano,1260,640,Sí,05/10/2025
+H0331,Chucuito,Urbano,M,45,Secundaria,6,Aimara,2480,1220,Sí,21/11/2025
+H0246,Puno,RURAL,M,20,Secundaria,9,Aimara,830,770,No,11/11/2025
+H0067,Puno,Urbano,F,46,Superior no universitaria,6,Quechua,2780,2270,Sí,06/10/2025
+H0272,Sandia,Rural,M,71,Superior no universitaria,4,Quechua,1050,620,Sí,18/10/2025
+H0379,Azángaro,Urbano,M,18,Primaria,4,Castellano,1690,1300,Sí,19/10/2025
+H0426,Azángaro,Urbano,M,65,Primaria,4,Quechua,2090,1340,Sí,2025-11-02
+H0544,Puno,urbano,F,64,Secundaria,6,Quechua,800,980,No,22/11/2025
+H0560,Lampa,RURAL,M,47,Primaria,3,Castellano,2740,2220,No,15/10/2025
+H0121,San Antonio de Putina,Rural,M,28,Secundaria,6,Aimara,900,790,Sí,12/10/2025
+H0320,Puno,Urbano,M,64,Primaria,5,Castellano,1580,1250,Sí,2025-10-13
+H0088,Melgar,Rural,M,52,Secundaria,4,Aimara,660,580,Sí,06/10/2025
+H0189,San Antonio de Putina,Urbano,F,55,Secundaria,3,Quechua,2700,1940,Sí,22/10/2025
+H0344,San Antonio de Putina,Urbano,F,53,Secundaria,6,Castellano,970,,Sí,28/10/2025
+H0174,Sandia,Rural,M,51,Primaria,2,Quechua,1440,870,No,29/11/2025
+H0490,Puno,Urbano,M,51,Primaria,2,Aimara,,960,No,05/11/2025
+H0478,San Román,Urbano,M,25,Secundaria,2,Castellano,2410,1570,Sí,14/11/2025
+H0531,San Román,Rural,M,52,Secundaria,4,Castellano,2200,1570,No,21/10/2025
+H0440,El Collao,URBANO,F,68,Secundaria,5,Quechua,1120,780,No,15/11/2025
+H0119,Azángaro,Rural,F,70,Primaria,3,Castellano,530,1310,Sí,14/11/2025
+H0120,Lampa,Urbano,f,41,Primaria,5,Castellano,3380,2870,Sí,20/10/2025
+H0329,San Román,urbano,F,73,Secundaria,9,Aimara,2370,1790,Sí,04/10/2025
+H0455,Chucuito,Urbano,M,54,Superior no universitaria,3,Aimara,1770,1680,Sí,09/11/2025
+H0244,Huancané,Urbano,F,56,Secundaria,4,Castellano,1510,1550,Sí,24/11/2025
+H0139,Chucuito,Rural,M,61,Primaria,4,Quechua,1010,1070,No,07/10/2025
+H0146,Azángaro,Rural,M,50,Superior no universitaria,6,Quechua,2520,2080,No,26/10/2025
+H0149,Puno,Urbano,M,43,Superior no universitaria,3,Quechua,2040,1650,Sí,13/10/2025
+H0345,San Román,Urbano,M,36,Secundaria,6,Castellano,1330,1110,Sí,07/10/2025
+H0529,Carabaya,Rural,M,36,Secundaria,4,Aimara,1850,1590,No,03/11/2025
+H0163,Azángaro,Rural,M,39,Secundaria,8,Quechua,2500,1950,No,12/11/2025
+H0598,Chucuito,Urbano,M,46,Primaria,3,Aimara,890,970,Sí,01/11/2025
+H0115,Carabaya,Urbano,M,34,Superior no universitaria,7,Quechua,1480,1640,Sí,01/10/2025
+H0442,Huancané,Rural,M,57,Primaria,7,Quechua,280,1100,no,07/10/2025
+H0151,San Román,Urbano,M,63,Superior no universitaria,6,Castellano,,2810,Sí,21/10/2025
+H0584,Moho,Rural,M,49,Superior no universitaria,4,Aimara,820,,no,17/11/2025
+H0391,San Román,Urbano,M,58,Secundaria,6,Quechua,890,1310,Sí,19/10/2025
+H0383,Huancané,Rural,F,58,Sin nivel,4,Castellano,990,1190,No,09/10/2025
+H0032,San Román,Urbano,F,24,Secundaria,5,Quechua,3060,2100,Sí,24/10/2025
+H0569,San Antonio de Putina,Urbano,M,55,Primaria,5,Aimara,,1070,no,20/11/2025
+H0222,Huancané,Rural,M,45,Primaria,3,Aimara,720,380,No,01/10/2025
+H0336,El Collao,Rural,M,62,Primaria,6,Aimara,640,670,No,24/11/2025
+H0021,Lampa,Rural,Masculino,68,Sin nivel,4,Castellano,770,1490,No,09/10/2025
+H0474,San Román,Rural,M,53,Primaria,3,Quechua,1260,930,No,17/11/2025
+H0114,Puno,Rural,M,44,Primaria,3,Quechua,1150,970,Sí,2025-11-02
+H0373,San Román,Rural,M,50,Primaria,2,Aimara,1990,1530,No,22/11/2025
+H0001,Azángaro,Rural,M,81,Primaria,1,Aimara,1220,1100,No,2025-11-10
+H0257,Chucuito,Rural,M,27,Primaria,3,Quechua,530,480,Sí,05/11/2025
+H0446,Azángaro,Rural,F,29,Superior no universitaria,6,Quechua,1320,740,No,13/11/2025
+H0314,San Román,Urbano,M,68,Superior no universitaria,5,Castellano,3080,2180,Sí,2025-11-19
+H0075,San Román,Urbano,F,48,Primaria,2,Castellano,760,1490,No,02/10/2025
+H0359,Carabaya,Urbano,Femenino,60,Superior universitaria,4,Aimara,2770,1480,Sí,2025-11-13
+H0541,Melgar,Urbano ,F,26,Superior no universitaria,3,Quechua,1330,1000,No,12/11/2025
+H0003,Huancané,Rural,F,52,Superior no universitaria,5,Aimara,,1590,No,17/10/2025
+H0593,Yunguyo,Rural,M,44,Secundaria,5,Quechua,280,280,No,08/11/2025
+H0059,Puno,RURAL,M,48,Primaria,3,Aimara,1750,1210,Sí,31/10/2025
+H0520,Puno,Urbano,M,52,Primaria,10,Quechua,1270,1580,Sí,19/10/2025
+H0404,Puno,Urbano,F,24,Secundaria,4,Quechua,1240,1030,Sí,03/11/2025
+H0340,Sandia,rural,M,71,Superior no universitaria,1,Quechua,4310,1390,Sí,2025-11-13
+H0005,Chucuito,Rural,M,67,Primaria,8,Quechua,,820,No,2025-10-19
+H0279,Chucuito,Urbano,F,40,Primaria,2,Quechua,1720,1520,No,17/11/2025
+H0081,Carabaya,Urbano,F,35,Secundaria,6,Castellano,2180,1790,Sí,07/11/2025
+H0027,Azángaro,Urbano,F,55,Primaria,5,Castellano,2200,1730,Sí,18/10/2025
+H0217,Carabaya,Rural,M,40,Primaria,2,Castellano,970,580,Sí,05/10/2025
+H0411,Azángaro,Rural,F,65,Secundaria,3,Aimara,1160,810,No,20/11/2025
+H0512,Huancané,Rural,M,49,Secundaria,4,Aimara,2340,1600,Sí,26/11/2025
+H0148,Chucuito,Urbano,M,45,Secundaria,5,Quechua,2830,1760,No,26/11/2025
+H0015,Lampa,Rural,M,69,Secundaria,4,Castellano,2930,1860,No,01/10/2025
+H0175,Sandia,Urbano,M,31,Primaria,5,Aimara,1820,840,Sí,2025-10-06
+H0087,Huancané,Rural,F,43,Primaria,1,Quechua,1030,1040,No,09/10/2025
+H0166,Puno,Urbano,F,57,Superior no universitaria,6,Castellano,2100,1500,Sí,30/11/2025
+H0540,Melgar,Urbano,M,44,Primaria,5,Aimara,2470,1830,No,28/11/2025
+H0060,San Román,Rural,M,40,Secundaria,7,Quechua,2250,1820,No,2025-10-08
+H0534,Yunguyo,Rural,F,52,Primaria,3,Quechua,1200,1170,Sí,25/11/2025
+H0165,Chucuito,Rural,M,47,Primaria,6,Aimara,760,1140,Sí,06/10/2025
+H0361,San Antonio de Putina,Rural,M,42,Sin nivel,4,Aimara,610,630,No,19/10/2025
+H0042,Chucuito,Rural,F,53,Primaria,3,Quechua,1010,440,Sí,26/11/2025
+H0347,Lampa,Rural,F,60,Primaria,6,Aimara,800,710,No,21/10/2025
+H0080,Carabaya,Urbano,M,46,Primaria,5,Aimara,1440,1310,Sí,15/10/2025
+H0368,Puno,Urbano,M,32,Sin nivel,6,Castellano,2140,1770,No,04/11/2025
+H0029,El Collao,Rural,F,40,Primaria,2,Castellano,530,370,Sí,23/10/2025
+H0481,Azángaro,Rural,F,50,Secundaria,3,Quechua,1170,810,Sí,27/11/2025
+H0407,Chucuito,Rural,M,51,Primaria,3,Quechua,1780,1650,Sí,02/10/2025
+H0542,San Román,Rural,F,44,Sin nivel,4,Quechua,1160,1310,No,17/10/2025
+H0352,San Román,Urbano,M,48,Sin nivel,3,Castellano,1600,1250,Sí,07/10/2025
+H0085,Puno,Urbano,F,77,Secundaria,3,Castellano,6030,3960,No,06/11/2025
+H0063,Huancané,Rural,M,28,Superior no universitaria,2,Quechua,2380,1800,No,17/10/2025
+H0600,Puno,Urbano,F,28,Secundaria,4,Quechua,5000,2860,si,2025-10-03
+H0137,San Román,Urbano,M,53,Secundaria,4,Castellano,2420,1930,Sí,12/11/2025
+H0112,Chucuito,Rural,F,46,Secundaria,4,Quechua,1060,790,No,24/11/2025
+H0195,San Antonio de Putina,Rural,f,67,Primaria,5,Quechua,650,660,No,11/10/2025
+H0480,San Román,Urbano,M,30,Secundaria,8,Castellano,1050,1620,Sí,28/11/2025
+H0044,San Román,Urbano,M,35,Superior universitaria,2,Quechua,1790,1340,No,10/11/2025
+H0396,San Román,Urbano,M,61,Superior no universitaria,4,Aimara,3640,3020,Sí,25/11/2025
+H0130,Melgar,rural,M,74,Secundaria,4,Aimara,990,1060,Sí,13/10/2025
+H0295,San Román,Urbano,M,64,Superior universitaria,4,Aimara,2000,1070,Sí,27/10/2025
+H0219,Melgar,Urbano,F,49,Secundaria,7,Quechua,1020,490,Sí,02/11/2025
+H0097,Lampa,Rural,M,52,Sin nivel,8,Quechua,860,1290,No,20/11/2025
+H0125,Chucuito,Rural,F,40,Primaria,3,Aimara,1370,1500,No,07/10/2025
+H0583,Azángaro,Rural,M,59,Secundaria,5,Aimara,1660,1360,No,26/11/2025
+H0227,Melgar,Urbano,M,62,Secundaria,4,Quechua,1210,800,Sí,16/10/2025
+H0178,Azángaro,Rural,Femenino,33,Primaria,2,Quechua,380,570,No,23/11/2025
+H0493,San Román,Urbano,M,44,Superior universitaria,3,Quechua,2990,1780,Sí,25/11/2025
+H0595,Azángaro,Urbano,F,47,Superior universitaria,4,Castellano,2540,2130,Sí,01/11/2025
+H0582,Puno,Urbano,M,39,Superior universitaria,5,Castellano,,2180,Sí,02/11/2025
+H0104,El Collao,Rural,F,34,Primaria,1,Quechua,1060,1370,No,02/10/2025
+H0082,San Antonio de Putina,Rural,M,50,Superior universitaria,3,Quechua,1080,1070,si,27/10/2025
+H0360,Lampa,Urbano,M,48,Superior universitaria,3,Aimara,3660,2410,Sí,31/10/2025
+H0507,Chucuito,Rural,M,45,Primaria,6,Quechua,440,370,No,09/11/2025
+H0265,San Antonio de Putina,Rural,F,30,Primaria,4,Quechua,730,990,Sí,04/10/2025
+H0324,San Román,Rural,M,45,Sin nivel,1,Aimara,710,480,No,28/11/2025
+H0228,Yunguyo,Rural,F,55,Superior no universitaria,4,Castellano,1630,1360,No,05/11/2025
+H0302,Chucuito,Rural,M,57,Primaria,5,Quechua,620,1090,si,17/10/2025
+H0276,Melgar,Rural,M,50,Secundaria,3,Quechua,1610,1330,No,30/11/2025
+H0586,Melgar,Rural,F,48,Secundaria,6,Quechua,1280,1410,No,17/11/2025
+H0264,San Román,Urbano,M,56,Superior universitaria,5,Aimara,,850,No,18/11/2025
+H0548,Chucuito,Rural,M,65,Superior universitaria,1,Castellano,1110,690,No,17/11/2025
+H0491,Melgar,Rural,M,65,Secundaria,4,Quechua,960,1250,si,04/10/2025
+H0254,Sandia,Urbano,M,49,Secundaria,4,Aimara,1570,1290,Sí,15/10/2025
+H0172,Chucuito,Rural,F,36,Secundaria,7,Aimara,2270,1880,No,27/11/2025
+H0238,San Antonio de Putina,Urbano,M,52,Superior no universitaria,4,Castellano,2880,,Sí,04/10/2025
+H0412,San Román,Urbano,F,41,Superior no universitaria,3,Castellano,3230,1980,Sí,02/11/2025
+H0140,San Román,URBANO,M,40,Secundaria,4,Quechua,2670,2130,Sí,25/11/2025
+H0304,Lampa,Rural,F,54,Superior no universitaria,5,Quechua,2010,1840,Sí,06/11/2025
+H0268,Puno,Urbano,M,45,Superior universitaria,3,Quechua,1380,920,No,2025-11-16
+H0556,San Román,Urbano,M,58,Superior universitaria,1,Castellano,2160,1340,Sí,20/11/2025
+H0479,Carabaya,Urbano,M,38,Secundaria,3,Castellano,1200,1320,Sí,20/11/2025
+H0213,Carabaya,Rural,M,42,Primaria,1,Quechua,340,570,Sí,02/10/2025
+H0199,Carabaya,Urbano,M,60,Secundaria,5,Quechua,2320,1640,No,18/10/2025
+H0539,San Román,Urbano,M,47,Superior universitaria,5,Quechua,2300,1400,Sí,23/11/2025
+H0016,San Román,Urbano,M,40,Superior no universitaria,2,Castellano,2090,1650,Sí,31/10/2025
+H0164,San Román,Urbano,F,59,Primaria,6,Quechua,1510,1600,No,24/11/2025
+H0458,San Román,Urbano,F,18,Secundaria,5,Castellano,2600,2120,Sí,05/11/2025
+H0514,Azángaro,Rural,M,51,Secundaria,7,Quechua,2570,1770,no,13/10/2025
+H0430,San Román,Urbano,F,32,Secundaria,6,Aimara,2320,1050,Sí,12/10/2025
+H0038,El Collao,Rural,M,27,Primaria,4,Aimara,600,950,Sí,21/10/2025
+H0528,Yunguyo,Rural,M,40,Secundaria,5,Quechua,1840,990,Sí,06/11/2025
+H0207,Puno,Urbano,M,36,Secundaria,4,Quechua,1960,1580,No,15/10/2025
+H0296,Huancané,Rural,M,35,Primaria,3,Quechua,600,750,No,23/11/2025
+H0410,San Román,Urbano,F,55,Secundaria,6,Castellano,1450,1010,Sí,11/11/2025
+H0074,Sandia,Rural,M,46,Primaria,3,Castellano,690,1090,Sí,25/11/2025
+H0409,Puno,Rural,M,54,Superior no universitaria,6,Castellano,2520,1570,Sí,27/10/2025
+H0105,San Román,Urbano,F,45,Primaria,1,Quechua,1350,1170,No,31/10/2025
+H0465,Azángaro,Rural,M,60,Primaria,6,Quechua,1700,1440,No,02/11/2025
+H0017,El Collao,RURAL,M,65,Sin nivel,2,Quechua,1740,1820,No,08/10/2025
+H0092,Azángaro,Rural,M,49,Primaria,8,Quechua,930,1370,No,08/10/2025
+H0089,Melgar,Rural,F,36,Primaria,3,Aimara,1340,480,No,16/11/2025
+H0434,Sandia,Rural,M,39,Primaria,5,Aimara,1080,980,Sí,01/11/2025
+H0206,San Román,Urbano,M,35,Secundaria,2,Aimara,840,850,No,17/11/2025
+H0103,Melgar,Rural,F,30,Sin nivel,2,Aimara,470,1010,No,06/11/2025
+H0239,Chucuito,Rural,M,38,Secundaria,2,Quechua,770,1100,Sí,11/11/2025
+H0387,Carabaya,Urbano,M,21,Secundaria,4,Castellano,2700,2160,Sí,02/10/2025
+H0247,Huancané,Rural,F,56,Superior no universitaria,5,Aimara,920,620,Sí,03/10/2025
+H0158,El Collao,Rural,M,48,Superior no universitaria,3,Quechua,2320,,Sí,09/11/2025
+H0327,Chucuito,Urbano,M,45,Secundaria,8,Castellano,1880,1780,Sí,31/10/2025
+H0134,San Román,Urbano,M,40,Superior no universitaria,6,Castellano,3650,2590,Sí,17/10/2025
+H0419,Puno,Urbano,F,66,Primaria,6,Castellano,1750,1170,Sí,17/11/2025
+H0438,Carabaya,Urbano,M,52,Primaria,6,Aimara,1920,1260,No,29/11/2025
+H0019,Carabaya,Urbano,F,34,Secundaria,6,Castellano,3120,2520,No,27/10/2025
+H0535,San Román,Rural,M,45,Primaria,5,Aimara,1490,1310,No,23/11/2025
+H0150,Carabaya,Rural,M,56,Primaria,4,Aimara,1170,240,no,17/10/2025
+H0462,Melgar,Rural,F,77,Secundaria,1,Castellano,900,570,No,2025-10-05
+H0275,El Collao,Rural,M,60,Superior universitaria,7,Quechua,2230,1540,No,25/10/2025
+H0485,Puno,Urbano,M,65,Sin nivel,3,Aimara,2390,1930,No,05/10/2025
+H0549,Huancané,Urbano,F,48,Superior universitaria,3,Aimara,3920,3290,Sí,24/11/2025
+H0312,San Román,Urbano,Femenino,37,Primaria,4,Quechua,,1680,No,21/10/2025
+H0424,San Román,Urbano,M,53,Secundaria,4,Aimara,1920,1760,Sí,23/11/2025
+H0006,San Román,Urbano,F,31,Secundaria,5,Castellano,2590,2170,si,17/10/2025
+H0269,San Román,urbano,F,59,Primaria,1,Castellano,980,220,Sí,15/10/2025
+H0035,Chucuito,Rural,M,58,Secundaria,3,Castellano,3700,1540,Sí,07/10/2025
+H0182,San Román,Urbano,F,30,Primaria,2,Castellano,1500,400,Sí,18/11/2025
+H0185,Carabaya,Urbano,M,51,Secundaria,6,Aimara,1050,1050,Sí,15/10/2025
+H0208,Azángaro,Rural,M,50,Secundaria,4,Quechua,1980,1920,No,11/11/2025
+H0579,Azángaro,Urbano,M,56,Secundaria,6,Quechua,3430,2220,Sí,01/11/2025
+H0095,San Antonio de Putina,Rural,m,43,Secundaria,3,Quechua,1110,1170,no,15/11/2025
+H0532,San Román,Rural,M,48,Primaria,4,Quechua,510,630,Sí,11/10/2025
+H0564,San Román,Urbano,M,39,Superior no universitaria,8,Quechua,4890,3240,Sí,18/11/2025
+H0354,El Collao,Rural,F,43,Superior no universitaria,8,Aimara,1040,870,No,23/10/2025
+H0123,Chucuito,Rural,M,64,Secundaria,7,Quechua,860,1460,si,18/10/2025
+H0370,Azángaro,Rural,M,41,Superior no universitaria,2,Quechua,610,510,No,21/11/2025
+H0494,San Román,Urbano,m,54,Primaria,3,Castellano,2260,1260,Sí,09/11/2025
+H0365,Sandia,Rural,M,39,Superior no universitaria,7,Quechua,1600,1260,No,09/11/2025
+H0079,Puno,Urbano,M,35,Superior universitaria,6,Castellano,2120,1500,Sí,06/11/2025
+H0351,Azángaro,Rural,M,54,Secundaria,6,Aimara,850,1230,no,20/11/2025
+H0062,Chucuito,Rural,Femenino,36,Secundaria,4,Aimara,1470,830,No,18/11/2025
+H0252,Azángaro,Rural,F,41,Sin nivel,7,Quechua,2130,1990,No,17/10/2025
+H0126,Puno,Rural,M,44,Secundaria,9,Aimara,640,,Sí,14/10/2025
+H0588,San Román,Urbano,F,32,Superior universitaria,2,Aimara,,1590,No,13/11/2025
+H0460,Puno,Urbano,M,67,Secundaria,4,Castellano,1990,1130,Sí,19/11/2025
+H0175,Sandia,Urbano,M,31,Primaria,5,Aimara,1820,840,Sí,2025-10-06
+H0348,Azángaro,Urbano,F,63,Secundaria,7,Aimara,,1510,Sí,27/11/2025
+H0509,El Collao,Rural,M,40,Primaria,5,Aimara,710,1160,No,07/10/2025
+H0563,Azángaro,Urbano,F,64,Secundaria,4,Quechua,1570,1370,Sí,03/10/2025
+H0408,San Román,Urbano,F,28,Secundaria,6,Castellano,2300,1640,No,28/10/2025
+H0068,Chucuito,Rural,M,28,Primaria,2,Aimara,,730,No,10/10/2025
+H0025,El Collao,Rural,M,57,Superior no universitaria,4,Quechua,1720,1380,Sí,23/11/2025
+H0501,San Román,URBANO,Masculino,59,Secundaria,5,Castellano,2450,2420,Sí,20/11/2025
+H0106,Puno,Urbano,Femenino,66,Superior universitaria,6,Quechua,2490,1730,Sí,30/10/2025
+H0528,Yunguyo,Rural,M,40,Secundaria,5,Quechua,1840,990,Sí,06/11/2025
+H0127,San Antonio de Putina,Rural,M,41,Primaria,3,Aimara,,1250,Sí,25/10/2025
+H0554,San Román,Rural,F,42,Superior no universitaria,5,Quechua,1300,370,Si,13/10/2025
+H0335,San Román,Urbano,M,51,Superior no universitaria,3,Castellano,2430,1660,SI,21/10/2025
+H0492,Lampa,Rural,M,56,Sin nivel,7,Aimara,300,1020,No,11/10/2025
+H0179,San Román,URBANO,M,22,Sin nivel,4,Castellano,1520,1020,Sí,02/10/2025
+H0553,El Collao,Rural,M,58,Secundaria,3,Quechua,670,690,Sí,21/10/2025
+H0571,San Román,Urbano,M,35,Primaria,4,Aimara,1120,1140,No,14/10/2025
+H0136,San Antonio de Putina,Rural,M,32,Primaria,5,Quechua,1210,1090,No,03/11/2025
+H0224,Lampa,Rural,F,60,Primaria,7,Aimara,670,530,no,10/11/2025
+H0066,Yunguyo,Urbano,M,36,Secundaria,5,Aimara,770,510,Sí,29/10/2025
+H0574,Melgar,Rural,M,29,Primaria,4,Castellano,1320,1030,Sí,06/11/2025
+H0518,Melgar,rural,M,53,Primaria,3,Quechua,540,150,Sí,06/10/2025
+H0094,San Román,Urbano,Masculino,41,Secundaria,5,Quechua,3140,2190,Sí,21/10/2025
+H0502,Carabaya,Rural,M,18,Sin nivel,8,Aimara,1470,1430,No,18/11/2025
+H0070,Chucuito,Urbano,M,46,Primaria,5,Castellano,950,1110,Sí,16/11/2025
+H0037,Melgar,Rural,M,27,Primaria,6,Aimara,380,230,No,2025-11-02
+H0297,Puno,Rural,M,59,Primaria,3,Castellano,620,670,No,16/11/2025
+H0161,Melgar,Rural,F,34,Primaria,2,Quechua,1270,700,No,21/10/2025
+H0363,San Román,Urbano,M,47,Secundaria,3,Quechua,2420,2030,Sí,17/10/2025
+H0012,Sandia,Urbano,F,43,Superior no universitaria,4,Quechua,990,1520,Sí,12/10/2025
+H0145,Sandia,Rural,F,50,Sin nivel,2,Quechua,,1600,Sí,08/11/2025
+H0406,San Antonio de Putina,Urbano,F,40,Secundaria,3,Castellano,,730,Sí,22/10/2025
+H0519,Lampa,Rural,M,43,Secundaria,1,Aimara,1870,1880,Sí,28/11/2025
+H0128,San Román,Urbano,F,28,Superior universitaria,5,Quechua,1780,1840,Sí,06/10/2025
+H0471,El Collao,Urbano,Masculino,57,Primaria,5,Aimara,1900,1260,Sí,10/10/2025
+H0303,Puno,Urbano,M,55,Superior no universitaria,4,Aimara,2890,1620,Sí,2025-11-11
+H0010,Carabaya,Rural,M,38,Sin nivel,6,Aimara,1080,1180,No,05/10/2025
+H0530,Sandia,Rural,M,61,Secundaria,5,Quechua,2810,2420,No,16/11/2025
+H0177,San Román,Urbano,M,62,Secundaria,8,Aimara,2310,1440,Sí,06/10/2025
+H0232,Azángaro,Rural,F,52,Sin nivel,4,Quechua,2080,1610,No,28/11/2025
+H0211,Azángaro,Urbano,M,40,Secundaria,5,Castellano,1740,1440,Si,17/10/2025
+H0129,Huancané,Rural,M,32,Secundaria,3,Quechua,1200,1200,Sí,06/11/2025
+H0144,Chucuito,Urbano,M,52,Primaria,7,Castellano,1160,1150,Sí,16/10/2025
+H0242,Sandia,Rural,M,48,Primaria,5,Castellano,1550,1290,No,27/11/2025
+H0008,Azángaro,Urbano,F,46,Secundaria,2,Quechua,1160,1040,No,2025-10-02
+H0343,Puno,urbano,M,60,Secundaria,3,Castellano,1870,1020,Sí,20/11/2025
+H0299,Huancané,Rural,M,46,Primaria,6,Castellano,1060,1150,Sí,11/10/2025
+H0311,Azángaro,Urbano,M,46,Superior universitaria,3,Aimara,1970,1640,Sí,04/11/2025
+H0255,Moho,Rural,M,44,Primaria,5,Quechua,370,710,Sí,18/11/2025
+H0429,Sandia,Rural,F,52,Secundaria,4,Aimara,2200,1500,No,31/10/2025
+H0533,Azángaro,Rural,M,18,Primaria,10,Castellano,1330,1260,No,22/10/2025
+H0576,Azángaro,Urbano,M,56,Secundaria,2,Aimara,2650,1830,Sí,12/11/2025
+H0009,San Antonio de Putina,Rural,Masculino,45,Secundaria,3,Quechua,610,1120,Sí,21/10/2025
+H0157,San Román,Urbano,M,31,Superior no universitaria,3,Castellano,3080,1510,Sí,05/11/2025
+H0028,Melgar,Rural,m,40,Primaria,1,Quechua,1450,1250,No,10/11/2025
+H0437,San Román,Urbano,F,48,Superior no universitaria,6,Castellano,2350,1610,Sí,12/11/2025
+H0267,Lampa,Rural,M,42,Secundaria,9,Aimara,1840,,No,2025-11-28
+H0315,San Román,Urbano,M,40,Secundaria,6,Castellano,2400,1540,SI,21/11/2025
+H0065,San Román,Rural,M,55,Primaria,4,Aimara,1530,1050,Sí,13/10/2025
+H0483,Azángaro,Rural,F,31,Primaria,7,Aimara,2180,2130,no,28/10/2025
+H0256,San Román,Urbano,F,62,Superior universitaria,4,Castellano,3980,2280,Sí,18/10/2025
+H0473,Azángaro,Urbano,F,50,Superior no universitaria,7,Quechua,2550,1950,Sí,25/10/2025
+H0154,Azángaro,Urbano,M,60,Secundaria,6,Quechua,1600,710,No,14/10/2025
+H0049,San Román,Urbano,M,47,Superior no universitaria,2,Castellano,1340,1040,Sí,14/10/2025
+H0209,San Román,Rural,M,43,Primaria,4,Quechua,1220,470,No,23/11/2025
+H0469,Puno,Urbano,M,41,Primaria,7,Aimara,2740,2470,Sí,17/11/2025
+H0288,Yunguyo,Rural,F,55,Sin nivel,1,Aimara,650,860,No,04/11/2025
+H0002,San Antonio de Putina,Rural,m,50,Primaria,3,Quechua,680,610,Sí,26/11/2025
+H0428,Puno,Urbano,m,33,Superior universitaria,3,Aimara,2420,1930,SI,04/11/2025
+H0342,San Román,RURAL,M,32,Sin nivel,3,Quechua,1240,1090,No,25/11/2025
+H0270,Lampa,Rural,M,45,Primaria,3,Quechua,,650,No,06/11/2025
+H0266,Azángaro,Urbano,M,32,Primaria,7,Quechua,1910,2280,Sí,11/11/2025
+H0557,Melgar,Urbano,F,46,Superior no universitaria,4,Castellano,5790,4020,Sí,14/11/2025
+H0521,San Román,Urbano,F,68,Superior universitaria,7,Quechua,2840,1530,Sí,07/10/2025
+H0497,Melgar,Rural,F,39,Secundaria,5,Aimara,980,1290,Sí,15/10/2025
+H0369,Yunguyo,Rural,F,25,Superior no universitaria,3,Quechua,640,780,Sí,21/11/2025
+H0096,San Antonio de Putina,Rural,M,71,Primaria,5,Quechua,999999,800,No,01/10/2025
+H0591,El Collao,Rural,M,69,Primaria,5,Aimara,1070,1240,No,24/10/2025
+H0353,Puno,Urbano,M,73,Secundaria,1,Castellano,3060,1510,Sí,17/11/2025
+H0043,Carabaya,Urbano,F,25,Secundaria,6,Aimara,2720,1750,Sí,10/10/2025
+H0362,Azángaro,Rural,M,21,Secundaria,7,Aimara,1320,1490,Sí,05/11/2025
+H0472,San Antonio de Putina,Rural,M,40,Secundaria,5,Quechua,730,700,Sí,25/10/2025
+H0546,Lampa,Rural,F,39,Sin nivel,5,Quechua,520,590,No,29/11/2025
+H0117,Puno,Urbano,m,41,Primaria,6,Quechua,3330,2360,Sí,05/10/2025
+H0425,Carabaya,Urbano ,F,56,Secundaria,7,Quechua,,1500,Sí,23/11/2025
+H0046,Huancané,Rural,F,44,Primaria,1,Quechua,860,930,No,10/11/2025
+H0162,El Collao,Rural,Masculino,47,Sin nivel,3,Quechua,1290,1180,No,25/10/2025
+H0543,San Román,Rural,F,32,Superior no universitaria,1,Quechua,1680,1570,Sí,19/10/2025
+H0118,Melgar,Rural,F,36,Sin nivel,6,Castellano,450,480,Sí,19/11/2025
+H0289,Lampa,Rural,M,45,Superior universitaria,3,Aimara,1890,1290,Sí,23/11/2025
+H0078,Sandia,Rural,M,24,Sin nivel,4,Castellano,560,950,No,04/11/2025
+H0547,Azángaro,Rural,F,44,Primaria,5,Quechua,2500,2420,No,15/11/2025
+H0390,Azángaro,Rural,F,43,Primaria,7,Castellano,1080,1030,No,29/11/2025
+H0059,Puno,RURAL,M,48,Primaria,3,Aimara,1750,1210,Sí,31/10/2025
+H0413,San Román,Urbano,M,150,Secundaria,3,Castellano,4120,2460,Sí,23/10/2025
+H0064,Puno,Urbano,M,27,Superior no universitaria,6,Castellano,1800,1440,No,09/10/2025
+H0339,Sandia,Rural,M,58,Secundaria,4,Quechua,2600,2480,No,29/10/2025
+H0316,Azángaro,Urbano,M,32,Secundaria,3,Aimara,1040,1040,Sí,18/10/2025
+H0300,San Román,Urbano,F,49,Secundaria,3,Quechua,1020,680,Sí,19/11/2025
+H0400,Melgar,Rural,M,36,Secundaria,2,Castellano,1150,950,No,26/10/2025
+H0231,Puno,Rural,m,52,Secundaria,3,Quechua,1100,760,No,28/10/2025
+H0298,Puno,Urbano,M,52,Secundaria,8,Castellano,1930,1450,Sí,28/11/2025
+H0187,San Román,Rural,M,29,Primaria,6,Quechua,470,610,No,08/10/2025
+H0504,Carabaya,Rural,M,22,Primaria,7,Quechua,750,1430,Sí,20/11/2025
+H0200,Chucuito,Urbano,F,56,Primaria,5,Castellano,1450,1020,Sí,03/10/2025
+H0421,Puno,Urbano ,M,19,Superior universitaria,3,Aimara,3390,2220,Sí,31/10/2025
+H0366,Chucuito,Rural,M,18,Secundaria,7,Quechua,610,1150,No,20/11/2025
+H0511,El Collao,Rural,M,46,Secundaria,7,Quechua,1720,2060,Sí,20/10/2025
+H0397,Carabaya,Rural,F,28,Superior no universitaria,5,Castellano,1050,1700,Sí,16/10/2025
+H0122,San Román,Urbano,F,62,Secundaria,5,Aimara,2650,1820,Sí,03/10/2025
+H0594,Azángaro,urbano,F,38,Primaria,3,Aimara,999999,2360,No,19/11/2025
+H0248,Puno,Urbano,M,32,Secundaria,4,Quechua,1910,1030,Si,01/11/2025
+H0308,Chucuito,Rural,Masculino,36,Sin nivel,3,Quechua,840,630,No,05/11/2025
+H0590,Chucuito,Urbano,M,61,Secundaria,7,Quechua,1180,770,Sí,28/11/2025
+H0477,San Román,Urbano,M,62,Primaria,6,Castellano,1470,1300,Sí,19/11/2025
+H0364,San Román,Urbano,F,70,Superior no universitaria,2,Quechua,2010,1380,Sí,20/10/2025
+H0159,Azángaro,Rural,F,66,Superior no universitaria,8,Quechua,1080,1310,Sí,18/11/2025
+H0086,Melgar,Rural,M,33,Superior universitaria,1,Aimara,2340,1240,Sí,28/11/2025
+H0470,El Collao,Rural,M,40,Secundaria,3,Quechua,980,1470,Sí,18/10/2025
+H0226,Chucuito,Rural,F,56,Primaria,5,Aimara,840,1710,No,04/10/2025
+H0377,San Román,Rural,M,40,Primaria,1,Aimara,660,1280,Sí,10/10/2025
+H0263,El Collao,Urbano,F,59,Secundaria,2,Aimara,1550,1040,Sí,21/11/2025
+H0332,San Román,Urbano,Femenino,26,Secundaria,4,Quechua,,1680,no,16/10/2025
+H0234,Melgar,Urbano,M,42,Secundaria,6,Castellano,2950,1810,No,2025-10-20
+H0077,Azángaro,Rural,M,62,Sin nivel,4,Quechua,1130,1300,Sí,04/11/2025
+H0476,San Román,Urbano,M,43,Superior universitaria,3,Castellano,4550,2680,Sí,15/11/2025
+H0546,Lampa,Rural,F,39,Sin nivel,5,Quechua,520,590,No,29/11/2025
+H0422,El Collao,Rural,F,19,Secundaria,5,Quechua,1600,1460,No,19/10/2025
+H0183,San Román,Rural,F,42,Secundaria,4,Quechua,780,780,No,20/10/2025
+H0333,El Collao,Urbano,F,58,Secundaria,7,Quechua,1510,850,Sí,04/10/2025
+H0439,El Collao,Rural,M,49,Primaria,6,Aimara,1680,1600,No,2025-10-30
+H0050,Lampa,Urbano,Femenino,46,Sin nivel,5,Castellano,800,1050,Sí,14/11/2025
+H0006,San Román,Urbano,F,31,Secundaria,5,Castellano,2590,2170,si,17/10/2025
+H0235,Huancané,Urbano,M,31,Primaria,4,Castellano,1070,1040,No,27/10/2025
+H0487,Puno,Urbano,F,30,Primaria,4,Castellano,2200,1850,Sí,2025-10-22
+H0552,Puno,Urbano,f,51,Secundaria,5,Castellano,2190,1750,No,29/11/2025
+H0498,Chucuito,Urbano,M,53,Secundaria,5,Quechua,630,1040,SI,12/10/2025
+H0107,Melgar,Rural,M,53,Primaria,5,Quechua,1010,1290,no,25/10/2025
+H0444,Huancané,Rural,M,45,Primaria,4,Quechua,590,1160,No,21/10/2025
+H0489,San Román,Urbano,M,34,Superior universitaria,7,Castellano,3410,2200,No,02/11/2025
+H0013,Moho,Rural,M,19,Sin nivel,4,Quechua,1150,1290,Sí,04/10/2025
+H0191,Azángaro,Urbano,M,57,Secundaria,5,Aimara,970,1630,Sí,10/11/2025
+H0283,Puno,Rural,F,45,Secundaria,2,Aimara,2050,1040,No,18/11/2025
+H0030,Carabaya,Rural,M,40,Secundaria,5,Quechua,1480,1480,Sí,07/10/2025
+H0170,Huancané,Rural,M,38,Sin nivel,5,Quechua,1060,1300,No,05/11/2025
+H0181,San Román,Urbano,M,50,Superior no universitaria,4,Castellano,2050,1610,Sí,29/10/2025
+H0101,San Román,Urbano,F,61,Superior no universitaria,3,Quechua,950,590,Sí,20/11/2025
+H0198,Azángaro,Rural,Femenino,48,Primaria,8,Quechua,960,1370,No,16/11/2025
+H0496,San Román,Urbano,M,31,Primaria,3,Aimara,1700,1240,Sí,07/11/2025
+H0597,San Román,Urbano,F,63,Primaria,5,Quechua,590,750,No,07/10/2025
+H0374,Huancané,Urbano,M,56,Secundaria,4,Quechua,3150,1810,No,26/10/2025
+H0461,San Román,rural,M,63,Primaria,2,Aimara,680,590,No,02/10/2025
+H0414,San Román,Rural,F,59,Secundaria,5,Quechua,1810,2160,Sí,01/10/2025
+H0132,San Román,Urbano,F,39,Superior universitaria,4,Castellano,3220,2310,Sí,06/10/2025
+H0040,Chucuito,Urbano ,M,72,Secundaria,9,Aimara,2120,1750,SI,23/10/2025
+H0435,Puno,Rural,M,40,Secundaria,2,Quechua,1370,1730,Sí,07/11/2025
+H0216,Carabaya,Urbano,M,54,Secundaria,5,Castellano,1160,1040,No,09/11/2025
+H0475,Chucuito,Rural,F,40,Secundaria,2,Castellano,1560,1490,Sí,11/11/2025
+H0457,San Román,URBANO,M,65,Sin nivel,7,Aimara,2790,1400,SI,21/10/2025
+H0261,Yunguyo,Rural,M,44,Primaria,6,Castellano,580,1000,Sí,06/10/2025
+H0036,Sandia,Rural,Masculino,62,Primaria,4,Quechua,1810,1240,No,22/10/2025
+H0310,Puno,rural,M,63,Primaria,5,Castellano,1000,1300,Sí,13/10/2025
+H0277,Puno,Urbano,F,52,Secundaria,6,Aimara,3030,2520,Sí,29/10/2025
+H0394,Chucuito,Rural,F,41,Primaria,3,Castellano,650,670,No,2025-10-14
+H0108,San Román,Urbano,M,36,Secundaria,3,Castellano,930,590,Sí,24/11/2025
+H0578,Puno,Urbano,F,31,Sin nivel,7,Castellano,600,790,Sí,2025-11-13
+H0525,Chucuito,Urbano,M,55,Superior universitaria,9,Aimara,2450,1760,si,12/11/2025
+H0048,Azángaro,RURAL,M,48,Primaria,5,Quechua,1140,1090,No,18/11/2025
+H0204,San Román,Urbano,M,54,Primaria,5,Quechua,,1200,Sí,31/10/2025
+H0022,El Collao,Rural,F,65,Secundaria,7,Aimara,1730,1120,No,13/11/2025
+H0403,El Collao,Rural,M,42,Primaria,3,Aimara,450,510,No,08/11/2025
+H0084,Puno,Urbano,M,43,Superior universitaria,6,Castellano,3500,2450,Sí,04/11/2025
+H0131,Sandia,Rural,f,38,Primaria,6,Aimara,1230,1330,Sí,07/11/2025
+H0416,Puno,Urbano,M,36,Superior no universitaria,5,Castellano,4620,2930,Sí,10/10/2025
+H0287,San Román,Urbano,M,58,Secundaria,5,Aimara,4360,2920,Sí,05/11/2025
+H0124,Chucuito,Rural,F,34,Secundaria,4,Quechua,1420,880,Sí,25/10/2025
+H0034,Melgar,Rural,Femenino,33,Primaria,4,Aimara,1600,1870,No,17/11/2025
+H0517,Huancané,Urbano,F,44,Secundaria,3,Aimara,2330,2200,Sí,10/11/2025
+H0020,Azángaro,Urbano,M,35,Primaria,2,Aimara,,2120,Sí,24/10/2025
+H0568,San Antonio de Putina,Rural,M,63,Secundaria,7,Quechua,1230,1290,Sí,24/10/2025
+H0220,Azángaro,Rural,M,41,Superior universitaria,4,Aimara,1690,1840,Sí,22/11/2025
+H0482,El Collao,Rural,M,82,Superior universitaria,3,Castellano,1500,1000,Sí,22/11/2025
+H0357,Carabaya,Rural,M,68,Primaria,2,Aimara,730,360,Sí,01/11/2025
+H0225,El Collao,Urbano,M,35,Superior universitaria,3,Quechua,4230,2340,Sí,2025-10-01
+H0093,Sandia,Rural,M,56,Secundaria,3,Castellano,,720,No,06/10/2025
+H0152,Chucuito,Urbano,M,57,Secundaria,3,Quechua,920,550,Sí,30/10/2025
+H0587,Puno,Rural,M,52,Primaria,4,Aimara,770,150,Sí,09/10/2025
+H0318,Lampa,Rural,M,41,Primaria,4,Aimara,470,810,Sí,12/10/2025
+H0449,Melgar,Rural,m,54,Sin nivel,5,Aimara,1510,1300,No,21/10/2025
+H0523,Sandia,RURAL,F,64,Primaria,5,Quechua,1370,1590,Sí,21/10/2025
+H0280,El Collao,Rural,M,50,Primaria,4,Quechua,1080,680,Sí,18/10/2025
+H0350,San Román,Urbano,M,49,Superior universitaria,3,Castellano,3780,2620,No,25/11/2025
+H0375,Sandia,RURAL,F,39,Superior universitaria,1,Quechua,1210,540,No,2025-10-26
+H0401,Azángaro,Rural,F,52,Sin nivel,2,Quechua,680,440,No,25/11/2025
+H0258,Sandia,Rural,f,40,Primaria,4,Quechua,990,1150,No,29/10/2025
+H0073,San Román,Urbano,M,27,Secundaria,5,Castellano,999999,1760,No,20/11/2025
+H0196,Huancané,Rural,Femenino,36,Secundaria,3,Quechua,1940,,Sí,24/10/2025
+H0484,Huancané,Urbano,M,63,Superior no universitaria,2,Castellano,2900,2240,Sí,06/11/2025
+H0138,San Román,Urbano,M,49,Primaria,6,Quechua,1290,1150,Sí,09/11/2025
+H0495,San Román,Urbano,Femenino,52,Sin nivel,7,Castellano,1720,830,Sí,2025-10-22
+H0551,San Román,Urbano,m,71,Primaria,2,Quechua,940,730,Sí,05/10/2025
+H0463,Sandia,Rural,M,69,Primaria,4,Aimara,1000,1400,Sí,08/11/2025
+H0202,San Antonio de Putina,Rural,F,41,Sin nivel,3,Aimara,570,,SI,17/10/2025
+H0313,Lampa,Rural,F,37,Primaria,4,Quechua,1130,1310,No,25/10/2025
+H0291,El Collao,RURAL,F,67,Sin nivel,5,Quechua,1680,1460,No,18/10/2025
+H0190,Chucuito,Rural,M,59,Secundaria,5,Castellano,1000,1670,No,03/11/2025
+H0113,San Antonio de Putina,Urbano,M,42,Superior universitaria,6,Quechua,3980,2920,No,2025-10-01
+H0184,Yunguyo,Rural,M,53,Superior no universitaria,2,Quechua,820,1410,No,03/11/2025
+H0153,Melgar,Rural,M,56,Primaria,6,Quechua,1940,1580,no,09/10/2025
+H0326,San Román,Urbano,F,76,Primaria,4,Aimara,2450,1690,Sí,13/10/2025
+H0045,Azángaro,Urbano,F,53,Sin nivel,5,Castellano,1580,1760,No,21/11/2025
+H0445,Carabaya,Rural,m,53,Primaria,3,Quechua,430,530,No,23/11/2025
+H0007,San Román,Rural,M,40,Secundaria,8,Castellano,850,1100,No,23/11/2025
+H0251,Yunguyo,RURAL,M,42,Primaria,4,Quechua,1550,1110,Sí,25/10/2025
+H0076,Moho,Urbano,F,40,Primaria,4,Aimara,3760,2650,Sí,19/10/2025
+H0513,Yunguyo,Rural,M,38,Sin nivel,4,Quechua,590,940,No,03/10/2025
+H0392,Chucuito,Rural,M,43,Primaria,5,Quechua,710,1330,Si,07/11/2025
+H0433,Puno,Urbano,M,35,Superior no universitaria,4,Castellano,1750,1100,Sí,19/11/2025
+H0069,San Román,Rural,F,35,Secundaria,3,Quechua,1290,1190,No,21/10/2025
+H0168,Puno,Rural,M,51,Secundaria,5,Aimara,1020,1230,No,14/11/2025
+H0555,Melgar,Rural,M,42,Secundaria,10,Castellano,2280,2340,No,11/11/2025
+H0367,San Román,Urbano,M,52,Secundaria,4,Castellano,1170,840,Sí,21/10/2025
+H0346,Lampa,Urbano,M,49,Primaria,2,Castellano,930,650,Sí,05/10/2025
+H0585,El Collao,Rural,M,41,Secundaria,5,Quechua,860,1340,No,16/10/2025
+H0536,Azángaro,Urbano,M,48,Secundaria,5,Castellano,4090,2580,Sí,16/10/2025
+H0399,Moho,Urbano,M,59,Sin nivel,3,Quechua,,1490,Sí,26/10/2025
+H0186,Moho,Rural,F,56,Secundaria,5,Quechua,999999,790,No,28/11/2025
+H0349,Azángaro,Rural,M,52,Secundaria,5,Quechua,960,990,Sí,09/11/2025
+H0212,Lampa,Rural,F,54,Primaria,3,Quechua,890,440,No,30/11/2025
+H0580,San Román,Urbano,M,57,Sin nivel,8,Aimara,700,580,No,04/10/2025
+H0503,San Román,URBANO,M,66,Secundaria,5,Quechua,2990,2110,Sí,29/10/2025
+H0538,Puno,Urbano,M,64,Superior universitaria,6,Castellano,2310,2150,Sí,03/11/2025
+H0197,San Román,Urbano ,M,36,Secundaria,5,Aimara,1800,1140,Sí,2025-11-01
+H0176,Puno,Urbano,F,69,Superior universitaria,5,Castellano,2150,1030,No,08/10/2025

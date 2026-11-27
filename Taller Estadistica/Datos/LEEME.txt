@@ -1,0 +1,9 @@
+DATOS FICTICIOS · SOLO PARA FINES DIDÁCTICOS
+
+Todos los archivos de esta carpeta fueron generados por simulación para el taller
+«OpenCode CLI: domina modelos de IA y lleva tu flujo de trabajo a la terminal».
+No corresponden a ninguna encuesta, registro ni boletín oficial.
+
+encuesta_hogares_puno.csv          Encuesta ficticia de hogares (con errores a propósito, para limpiar)
+provincias/                        13 archivos de empresas activas por provincia, en formatos distintos
+boletin_produccion_ficticio.pdf    Boletín ficticio con un cuadro para extraer a datos
